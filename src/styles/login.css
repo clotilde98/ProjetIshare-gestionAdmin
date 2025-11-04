@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,500;0,600&display=swap');
+
+body {
+  	margin: 0; 
+    line-height: normal;
+}
+
+.formParent {
+  	
+    width: 600px; 
+    height: 600px; 
+    margin: 0 auto; 
+    position: relative; 
+    background-color: #717873;
+    overflow: hidden;
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+    font-family: Montserrat;
+}
+
+.form {
+  	position: absolute;
+  	top: 50px;
+  	left: 150px;
+  	width: 300px;
+  	height: 419px;
+}
+
+.email {
+  	position: absolute;
+  	top: 181.23px;
+  	left: 0px;
+  	width: 327.5px;
+  	height: 45px;
+}
+
+.rectangle {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	border-radius: 4px;
+  	border: 1px solid #fff;
+  	box-sizing: border-box;
+  	width: 327.5px;
+  	height: 45px;
+}
+
+.formParentEmail {
+  	position: absolute;
+  	top: 16px; 
+  	left: 55.68px; 
+  	line-height: 20px;
+  	text-transform: uppercase;
+  	font-weight: 300;
+  	display: inline-block;
+  	width: 250px; 
+    background: transparent;
+    border: none;
+    color: inherit; 
+    padding: 0;
+    outline: none;
+}
+
+.userIcon {
+  	position: absolute;
+  	top: 13px;
+  	left: 13.1px;
+  	width: 21.8px;
+  	height: 20px;
+}
+
+.password {
+  	position: absolute;
+  	top: 246.23px;
+  	left: 0px;
+  	width: 327.5px;
+  	height: 45px;
+}
+
+.motDePasse {
+  	position: absolute;
+  	top: 16px;
+  	left: 55.68px;
+  	line-height: 20px;
+  	text-transform: uppercase;
+  	font-weight: 300;
+  	display: inline-block;
+  	width: 250px;
+    background: transparent;
+    border: none;
+    color: inherit; 
+    padding: 0;
+    outline: none;
+}
+
+.lockIcon {
+  	position: absolute;
+  	height: 33.33%;
+  	width: 3.27%;
+  	top: 19.69%;
+  	right: 91.57%;
+  	bottom: 46.98%;
+  	left: 5.17%;
+  	max-width: 100%;
+  	overflow: hidden;
+  	max-height: 100%;
+}
+
+.loginBtn {
+  	position: absolute;
+  	top: 334.23px;
+  	left: 0px;
+  	width: 327.5px;
+  	height: 45px;
+  	font-size: 16px;
+  	color: #2148c0;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    padding: 0;
+}
+
+.rectangle2 {
+  	position: absolute;
+  	top: 0px;
+  	left: 0px;
+  	box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.3);
+  	border-radius: 4px;
+  	background-color: #fff;
+  	width: 327.5px;
+  	height: 45px;
+}
+
+.connecter {
+    position: relative;
+  	top: 16px;
+  	left: 0px;
+  	line-height: 20px;
+  	line-height: 20px;
+  	text-transform: uppercase;
+  	font-weight: 600;
+  	display: inline-block;
+}
+
+.formParentMotDePasse {
+  	position: absolute;
+  	top: 399px;
+  	left: 149px;
+  	font-size: 16px;
+  	font-weight: 500;
+  	display: inline-block;
+  	width: 192px;
+}
+
+.group {
+  	position: absolute;
+  	height: 17.49%;
+  	width: 18.77%;
+  	top: 0%;
+  	right: 42.52%;
+  	bottom: 82.51%;
+  	left: 38.71%;
+}
+
